@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | George Construction</title>
+    <meta name="description"
+        content="Get a quote or contact George Construction for your next structural steel project.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="logo"><span>George</span>Construction</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <button class="mobile-menu-btn">☰</button>
+    </nav>
+
+    <!-- Small Page Header -->
+    <header
+        style="padding-top: 150px; padding-bottom: 50px; background: linear-gradient(180deg, var(--dark-bg) 0%, var(--surface) 100%); text-align: center; border-bottom: 1px solid var(--border-color);">
+        <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1rem;">Let's Build Together</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Connect with our
+            structural engineering experts for custom estimates and consulting.</p>
+    </header>
+
+    <section>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <span class="section-badge" style="margin-bottom: 2rem;">Get in Touch</span>
+
+                <div class="contact-item">
+                    <h4>📍 Headquarters</h4>
+                    <p>Soko Safi Mall</p>
+                    <p>Nairobi, Kenya</p>
+                </div>
+
+                <div class="contact-item">
+                    <h4>📞 Direct Contact</h4>
+                    <p>Phone: +254 700 000 000</p>
+                    <p>WhatsApp: +254 700 000 000</p>
+                </div>
+
+                <div class="contact-item">
+                    <h4>✉️ Email Support</h4>
+                    <p>Sales: [EMAIL_ADDRESS]</p>
+                    <p>Info: [EMAIL_ADDRESS]</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3 style="font-size: 2rem; margin-bottom: 2rem;">Send us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="john@company.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Project Type</label>
+                        <input type="text" id="subject" placeholder="e.g. Industrial Warehouse">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Project Details</label>
+                        <textarea id="message" required
+                            placeholder="Tell us about your structural requirements, timeline, and location..."></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width:100%;">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo"><span>George</span>Construction</div>
+                <p style="color:var(--text-muted); margin-top:1rem; font-size:0.9rem;">Leading the industry in
+                    pre-engineered structural steel with precision and excellence.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links" style="list-style:none;">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="footer-links" style="list-style:none;">
+                    <li><span style="color:var(--text-muted)">Soko Safi Mall, Nairobi, Kenya</span></li>
+                    <li><a href="mailto:[EMAIL_ADDRESS]">[EMAIL_ADDRESS]</a></li>
+                    <li><span style="color:var(--text-muted)">+254 700 000 000</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear"></span> George Construction. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
